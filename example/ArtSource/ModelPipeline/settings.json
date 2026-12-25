@@ -1,0 +1,5 @@
+{
+  "assets": "Assets/Models",
+  "scenes": "Assets/Models/Studies",
+  "copy": ["Assets/Settings"]
+}
